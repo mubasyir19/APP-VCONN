@@ -1,5 +1,5 @@
 import { Image } from 'expo-image';
-import { Link } from 'expo-router';
+import { Link, router } from 'expo-router';
 import { LockKeyhole, RadioTower, ShieldCheck } from 'lucide-react-native';
 import React from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
@@ -75,7 +75,7 @@ export default function OnBoardingScreen() {
             </View>
           </View>
           <View className='mt-16 flex flex-col gap-4'>
-            <Pressable className='bg-[#25D366] w-full py-4 rounded-full'>
+            <Pressable onPress={() => router.push('/phoneAuth')} className='bg-[#25D366] w-full py-4 rounded-full'>
               <Text className='text-black font-extrabold text-base text-center'>Get Started</Text>
             </Pressable>
             <Link

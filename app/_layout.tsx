@@ -17,6 +17,8 @@ export default function RootLayout() {
       <Stack screenOptions={{ headerShown: false }}>
         <Stack.Screen name='index' />
         <Stack.Screen name='onBoard' />
+        <Stack.Screen name='phoneAuth' />
+        <Stack.Screen name='verifyPhone' />
         <Stack.Screen name='(tabs)' />
         <Stack.Screen name='modal' options={{ presentation: 'modal', title: 'Modal' }} />
       </Stack>
